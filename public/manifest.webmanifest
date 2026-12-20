@@ -1,0 +1,10 @@
+{
+  "name": "Nyota - न्योता",
+  "short_name": "Nyota",
+  "description": "Invite your beloved ones",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF6E6",
+  "theme_color": "#7A1631",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

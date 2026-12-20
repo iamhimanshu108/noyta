@@ -1,0 +1,22 @@
+/* Second design pass: dividers, pickers, badges */
+.card .c-when { border-top: 1px solid; border-bottom: 1px solid; padding: calc(9px * var(--fs, 1)) 14px; width: 92%; border-radius: 6px; }
+.c-div { flex: none; margin: calc(-2px * var(--fs, 1)) 0; opacity: 0.9; }
+.card .bgl { z-index: 0; }
+.card .c-name { letter-spacing: 0.01em; }
+
+/* ---------- colour / background pickers ---------- */
+.pick-label { font-size: 13px; font-weight: 600; color: var(--muted); margin: 14px 0 8px; }
+.swatches { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; }
+.sw { flex: none; width: 64px; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0; }
+.sw span { width: 44px; height: 44px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1px var(--line); display: block; }
+.sw.on span { box-shadow: 0 0 0 3px var(--maroon); }
+.sw em, .bgt em { font-style: normal; font-size: 11px; line-height: 1.2; text-align: center; color: var(--ink, #333); }
+.bg-tiles { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; }
+.bgt { flex: none; width: 70px; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0; }
+.bgt-prev { width: 54px; height: 96px; border-radius: 8px; overflow: hidden; position: relative; box-shadow: 0 0 0 1px var(--line); }
+.bgt.on .bgt-prev { box-shadow: 0 0 0 3px var(--maroon); }
+.bgt-scale { position: absolute; left: 0; top: 0; width: 540px; height: 960px; transform: scale(0.1); transform-origin: top left; }
+.bgt-scale svg { position: absolute; inset: 0; }
+.g-new { position: absolute; top: 8px; left: 8px; background: var(--maroon); color: #fff; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; z-index: 2; }
+.editor > div { min-width: 0; }
+.panel { min-width: 0; }
